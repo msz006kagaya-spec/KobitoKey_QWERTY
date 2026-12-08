@@ -33,16 +33,16 @@
         };
 
         del {
-    timeout-ms = <51>;
-    key-positions = <8 9>;
-    bindings = <&kp DEL>;
-};
+            timeout-ms = <51>;
+            key-positions = <8 9>;
+            bindings = <&kp DEL>;
+        };
 
         combo_custom_6 {
-    timeout-ms = <50>;
-    key-positions = <7 8>;
-    bindings = <&mkp MB3>;
-};
+            timeout-ms = <50>;
+            key-positions = <7 8>;
+            bindings = <&mkp MB3>;
+        };
     };
 
     keymap {
@@ -50,40 +50,40 @@
 
         default_layer {
             bindings = <
-&kp Q        &kp W        &kp E        &kp R        &kp T        &kp Y        &kp U        &kp I        &kp O        &kp P
-&kp A        &kp S        &kp D        &kp F        &kp G        &kp H        &kp J        &kp K        &kp L        &kp MINUS
-&kp Z        &kp X        &kp C        &kp V        &kp B        &kp N        &kp M        &kp COMMA    &kp DOT      &kp QMARK
-&kp TAB      &kp LCMD     &kp LSHFT    &lt 2 SPACE  &kp LCTRL    &kp BSPC     &lt 1 ENTER  &kp RALT     &kp LBKT     &kp RBKT
+&kp Q    &kp W     &kp E      &kp R        &kp T      &kp Y     &kp U        &kp I      &kp O     &kp P
+&kp A    &kp S     &kp D      &kp F        &kp G      &kp H     &kp J        &kp K      &kp L     &kp MINUS
+&kp Z    &kp X     &kp C      &kp V        &kp B      &kp N     &kp M        &kp COMMA  &kp DOT   &kp QMARK
+&kp TAB  &kp LCMD  &kp LSHFT  &lt 2 SPACE  &kp LCTRL  &kp BSPC  &lt 1 ENTER  &kp RALT   &kp RBKT  &kp BSLH
             >;
         };
 
         layer1 {
             label = "NUMBER";
             bindings = <
-&kp N0         &mkp MB4       &kp UP         &mkp MB5       &kp COLON      &kp COMMA      &kp N7         &kp N8         &kp N9         &kp SLASH
-&kp EQUAL      &kp LEFT       &kp DOWN       &kp RIGHT      &kp SEMI       &kp DOT        &kp N4         &kp N5         &kp N6         &kp ASTRK
-&trans         &kp LG(LEFT)   &kp LG(RIGHT)  &kp LG(RIGHT)  &trans         &kp EQUAL      &kp N1         &kp N2         &kp N3         &kp MINUS
-&trans         &trans         &trans         &kp LSHFT      &trans         &trans         &trans         &trans         &kp N0         &kp PLUS
+&kp N0     &mkp MB4      &kp UP         &mkp MB5       &kp COLON  &kp COMMA  &kp N7  &kp N8  &kp N9  &kp SLASH
+&kp EQUAL  &kp LEFT      &kp DOWN       &kp RIGHT      &kp SEMI   &kp DOT    &kp N4  &kp N5  &kp N6  &kp ASTRK
+&trans     &kp LG(LEFT)  &kp LG(RIGHT)  &kp LG(RIGHT)  &trans     &kp EQUAL  &kp N1  &kp N2  &kp N3  &kp MINUS
+&trans     &trans        &trans         &kp LSHFT      &trans     &trans     &trans  &trans  &kp N0  &kp PLUS
             >;
         };
 
         layer2 {
             label = "FUNCTION";
             bindings = <
-&kp EXCL          &kp DQT           &kp HASH          &kp DLLR          &kp PRCNT         &kp AMPS          &kp CARET         &kp UNDER         &kp LPAR          &kp RPAR
-&trans            &trans            &trans            &trans            &bt BT_CLR        &kp PLUS          &kp MINUS         &kp AT            &kp LBKT          &kp RBKT
-&trans            &trans            &trans            &trans            &bt BT_CLR_ALL    &kp ASTRK         &kp SLASH         &kp LESS_THAN     &kp GREATER_THAN  &kp QMARK
-&trans            &trans            &trans            &trans            &trans            &kp DEL           &trans            &trans            &kp TILDE         &trans
+&kp EXCL  &kp DQT  &kp HASH  &kp DLLR  &kp PRCNT       &kp AMPS   &kp CARET  &kp UNDER      &kp LPAR          &kp RPAR
+&trans    &trans   &trans    &trans    &bt BT_CLR      &kp PLUS   &kp MINUS  &kp AT         &kp LBKT          &kp RBKT
+&trans    &trans   &trans    &trans    &bt BT_CLR_ALL  &kp ASTRK  &kp SLASH  &kp LESS_THAN  &kp GREATER_THAN  &kp QMARK
+&trans    &trans   &trans    &trans    &trans          &kp DEL    &trans     &trans         &kp TILDE         &trans
             >;
         };
 
         layer3 {
             label = "MOUSE";
             bindings = <
-&trans     &trans     &trans     &trans     &trans     &trans     &trans     &mkp MB3   &trans     &trans
-&trans     &trans     &trans     &trans     &trans     &trans     &mkp MB1   &mkp MB2   &trans     &trans
-&trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-&kp LSHFT  &trans     &kp LCMD   &kp LALT   &to 0      &trans     &trans     &trans     &to 0      &kp RALT
+&trans     &trans  &trans    &trans    &trans  &trans  &trans    &mkp MB3  &trans  &trans
+&trans     &trans  &trans    &trans    &trans  &trans  &mkp MB1  &mkp MB2  &trans  &trans
+&trans     &trans  &trans    &trans    &trans  &trans  &trans    &trans    &trans  &trans
+&kp LSHFT  &trans  &kp LCMD  &kp LALT  &to 0   &trans  &trans    &trans    &to 0   &kp RALT
             >;
         };
     };
